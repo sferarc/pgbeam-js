@@ -94,6 +94,15 @@ export type CreateAnomalyRuleStatus429 = Error;
  */
 export type CreateAnomalyRuleStatus500 = Error;
 
+export type CreateAnomalyRuleStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for creating or updating an anomaly rule. One rule exists per (project, credential, metric); creating a second for the same scope is a conflict.
  *

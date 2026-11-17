@@ -84,6 +84,15 @@ export type UpdateCacheRuleStatus429 = Error;
  */
 export type UpdateCacheRuleStatus500 = Error;
 
+export type UpdateCacheRuleStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for updating cache behavior of a query shape.
  * @type object

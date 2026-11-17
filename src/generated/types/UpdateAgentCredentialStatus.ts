@@ -97,6 +97,14 @@ export type UpdateAgentCredentialStatusStatus415 = Error;
  */
 export type UpdateAgentCredentialStatusStatus500 = Error;
 
+export type UpdateAgentCredentialStatusStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 /**
  * @description Request body for enabling or disabling an agent credential.
  * @type object

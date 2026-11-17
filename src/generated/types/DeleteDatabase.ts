@@ -58,6 +58,15 @@ export type DeleteDatabaseStatus429 = Error;
  */
 export type DeleteDatabaseStatus500 = Error;
 
+export type DeleteDatabaseStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type DeleteDatabaseOptions = {
   body?: never;
   path: DeleteDatabasePath;

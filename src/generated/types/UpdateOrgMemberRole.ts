@@ -65,6 +65,15 @@ export type UpdateOrgMemberRoleStatus409 = Error;
  */
 export type UpdateOrgMemberRoleStatus429 = Error;
 
+export type UpdateOrgMemberRoleStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Changes a member's role.
  * @type object

@@ -98,6 +98,14 @@ export type UpdateQueryTemplateStatus415 = Error;
  */
 export type UpdateQueryTemplateStatus500 = Error;
 
+export type UpdateQueryTemplateStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 /**
  * @description Request body for creating or updating a query template.
  * @type object

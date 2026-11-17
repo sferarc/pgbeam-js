@@ -71,6 +71,15 @@ export type UpdateSpendLimitStatus429 = Error;
  */
 export type UpdateSpendLimitStatus500 = Error;
 
+export type UpdateSpendLimitStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for updating an organization's monthly spend cap.
  * @type object

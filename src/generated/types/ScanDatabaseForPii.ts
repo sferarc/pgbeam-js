@@ -63,6 +63,15 @@ export type ScanDatabaseForPiiStatus429 = Error;
  */
 export type ScanDatabaseForPiiStatus500 = Error;
 
+export type ScanDatabaseForPiiStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type ScanDatabaseForPiiOptions = {
   body?: never;
   path: ScanDatabaseForPiiPath;

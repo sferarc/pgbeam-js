@@ -18,6 +18,15 @@ export type GetDemoStatus200 = DemoInfo;
  */
 export type GetDemoStatus429 = Error;
 
+export type GetDemoStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type GetDemoOptions = {
   body?: never;
   path?: never;

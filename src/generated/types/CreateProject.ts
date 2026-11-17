@@ -78,6 +78,15 @@ export type CreateProjectStatus429 = Error;
  */
 export type CreateProjectStatus500 = Error;
 
+export type CreateProjectStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for creating a project and its primary database, which are created atomically.
  * @type object

@@ -43,8 +43,20 @@ export type McpTransportStatus429 = Error;
  */
 export type McpTransportStatus500 = Error;
 
+export type McpTransportStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description JSON-RPC 2.0 request envelope for MCP over Streamable HTTP.
+ * @example {"jsonrpc":"2.0","id":"1","method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"my-agent","version":"1.0.0"}}}
+ * @example {"jsonrpc":"2.0","id":"2","method":"tools/list"}
+ * @example {"jsonrpc":"2.0","id":"3","method":"tools/call","params":{"name":"call_endpoint","arguments":{"operation_id":"ListProjects","query_params":{"org_id":"org_abc123"}}}}
  * @type object
  */
 export type McpTransportBody = McpRequest;

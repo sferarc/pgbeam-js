@@ -37,6 +37,32 @@ export type ScanTextStatus429 = Error;
  */
 export type ScanTextStatus503 = Error;
 
+export type ScanTextStatus402Headers = {
+  /**
+   * @description The payment challenge, in the `Payment` scheme. Its parameters are set by the platform payment layer, not by this operation.
+   * @type string | undefined
+   */
+  'WWW-Authenticate'?: string;
+};
+
+export type ScanTextStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
+export type ScanTextStatus503Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 5
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description One piece of untrusted text to inspect. The text is held in memory for the duration of the request and is never written to a log, a database, or an object store. See https://pgbeam.com/docs/prompt-scan for what that means precisely.
  * @type object

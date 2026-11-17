@@ -93,6 +93,15 @@ export type CreateCustomDomainStatus429 = Error;
  */
 export type CreateCustomDomainStatus500 = Error;
 
+export type CreateCustomDomainStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for attaching a custom domain to a project.
  * @type object

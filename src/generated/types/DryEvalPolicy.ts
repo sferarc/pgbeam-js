@@ -70,6 +70,15 @@ export type DryEvalPolicyStatus429 = Error;
  */
 export type DryEvalPolicyStatus500 = Error;
 
+export type DryEvalPolicyStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description A SQL statement to test plus the policy to test it against. Supply exactly one of policy_id (an existing saved policy) or policy (an unsaved draft, e.g. the in-progress editor form).
  * @type object

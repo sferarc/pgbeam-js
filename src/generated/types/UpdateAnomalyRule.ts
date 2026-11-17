@@ -98,6 +98,14 @@ export type UpdateAnomalyRuleStatus415 = Error;
  */
 export type UpdateAnomalyRuleStatus500 = Error;
 
+export type UpdateAnomalyRuleStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 /**
  * @description Request body for creating or updating an anomaly rule. One rule exists per (project, credential, metric); creating a second for the same scope is a conflict.
  *

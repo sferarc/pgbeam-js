@@ -93,6 +93,15 @@ export type ExportAuditLogsStatus429 = Error;
  */
 export type ExportAuditLogsStatus500 = Error;
 
+export type ExportAuditLogsStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type ExportAuditLogsOptions = {
   body?: never;
   path: ExportAuditLogsPath;

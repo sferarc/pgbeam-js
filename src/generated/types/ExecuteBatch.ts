@@ -85,6 +85,15 @@ export type ExecuteBatchStatus409 = ExecuteBatchStatus409Json | ExecuteBatchStat
  */
 export type ExecuteBatchStatus429 = Error;
 
+export type ExecuteBatchStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description A set of project-scoped operations to apply in one request, together with the failure semantics the caller wants. Every operation is authorized against the caller's scope before any of them runs, and a batch carrying an operation the caller's role does not permit is refused whole with 403 rather than half-applied. Authorization here is a property of the caller's role rather than a per-item runtime condition, so reporting it per item would make "you may not do this" look like an ordinary item failure and would invite a caller to send a batch of things it may not do to see which stick.
  *

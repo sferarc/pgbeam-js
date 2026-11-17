@@ -63,6 +63,15 @@ export type TestDatabaseConnectionStatus429 = Error;
  */
 export type TestDatabaseConnectionStatus500 = Error;
 
+export type TestDatabaseConnectionStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type TestDatabaseConnectionOptions = {
   body?: never;
   path: TestDatabaseConnectionPath;

@@ -97,6 +97,23 @@ export type UpdateDatabaseStatus429 = Error;
  */
 export type UpdateDatabaseStatus500 = Error;
 
+export type UpdateDatabaseStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
+export type UpdateDatabaseStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for partially updating an upstream database.
  * @type object

@@ -98,6 +98,14 @@ export type UpdateApprovalRuleStatus415 = Error;
  */
 export type UpdateApprovalRuleStatus500 = Error;
 
+export type UpdateApprovalRuleStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 /**
  * @description Request body for creating or updating an approval rule.
  * @type object

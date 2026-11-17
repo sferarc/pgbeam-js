@@ -83,7 +83,7 @@ export type ApproveApprovalRequestStatus500 = Error;
 export type ApproveApprovalRequestBody = ApprovalDecisionRequest | undefined;
 
 export type ApproveApprovalRequestOptions = {
-  body: ApproveApprovalRequestBody;
+  body?: ApproveApprovalRequestBody;
   path: ApproveApprovalRequestPath;
   query?: never;
   headers?: never;

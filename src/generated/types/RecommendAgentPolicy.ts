@@ -76,6 +76,15 @@ export type RecommendAgentPolicyStatus429 = Error;
  */
 export type RecommendAgentPolicyStatus500 = Error;
 
+export type RecommendAgentPolicyStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Optional parameters for a least-privilege policy recommendation. Every field is optional; an empty body analyzes the last 30 days of the credential's audit history.
  * @type object | undefined
@@ -83,7 +92,7 @@ export type RecommendAgentPolicyStatus500 = Error;
 export type RecommendAgentPolicyBody = PolicyRecommendationInput | undefined;
 
 export type RecommendAgentPolicyOptions = {
-  body: RecommendAgentPolicyBody;
+  body?: RecommendAgentPolicyBody;
   path: RecommendAgentPolicyPath;
   query?: never;
   headers?: never;

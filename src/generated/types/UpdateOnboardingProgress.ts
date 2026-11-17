@@ -71,6 +71,15 @@ export type UpdateOnboardingProgressStatus429 = Error;
  */
 export type UpdateOnboardingProgressStatus500 = Error;
 
+export type UpdateOnboardingProgressStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for advancing or dismissing onboarding.
  * @type object

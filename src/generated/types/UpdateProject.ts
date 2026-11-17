@@ -97,6 +97,23 @@ export type UpdateProjectStatus429 = Error;
  */
 export type UpdateProjectStatus500 = Error;
 
+export type UpdateProjectStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
+export type UpdateProjectStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for partially updating a project.
  * @type object

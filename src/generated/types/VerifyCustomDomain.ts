@@ -63,6 +63,15 @@ export type VerifyCustomDomainStatus429 = Error;
  */
 export type VerifyCustomDomainStatus500 = Error;
 
+export type VerifyCustomDomainStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type VerifyCustomDomainOptions = {
   body?: never;
   path: VerifyCustomDomainPath;

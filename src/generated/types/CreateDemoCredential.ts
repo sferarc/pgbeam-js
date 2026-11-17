@@ -38,6 +38,23 @@ export type CreateDemoCredentialStatus429 = Error;
  */
 export type CreateDemoCredentialStatus503 = Error;
 
+export type CreateDemoCredentialStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
+export type CreateDemoCredentialStatus503Headers = {
+  /**
+   * @description Seconds to wait before retrying, when waiting can help.
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Optional shaping of the demo credential. An empty body issues a free-tier credential, which is the intended path for an agent evaluating the product.
  * @type object | undefined
@@ -45,7 +62,7 @@ export type CreateDemoCredentialStatus503 = Error;
 export type CreateDemoCredentialBody = CreateDemoCredentialRequest | undefined;
 
 export type CreateDemoCredentialOptions = {
-  body: CreateDemoCredentialBody;
+  body?: CreateDemoCredentialBody;
   path?: never;
   query?: never;
   headers?: never;

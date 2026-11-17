@@ -57,6 +57,32 @@ export type ExportAccountDataStatus429 = Error;
  */
 export type ExportAccountDataStatus500 = Error;
 
+export type ExportAccountDataStatus200Headers = {
+  /**
+   * @description Entity tag for the representation in this response. Send it back in `If-None-Match` on a later read to be told `304 Not Modified` when nothing has changed, or in `If-Match` on a write to have that write refused if the resource changed in the meantime.
+   * @example "9f8a1c2b3d4e5f60a1b2c3d4e5f60718"
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
+export type ExportAccountDataStatus304Headers = {
+  /**
+   * @description Entity tag of the unchanged representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
+export type ExportAccountDataStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type ExportAccountDataOptions = {
   body?: never;
   path?: never;

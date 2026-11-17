@@ -98,6 +98,53 @@ export type CreateBudgetTopupStatus429 = Error;
  */
 export type CreateBudgetTopupStatus503 = Error;
 
+export type CreateBudgetTopupStatus201Headers = {
+  /**
+   * @description Base64url-encoded settlement receipt.
+   * @type string | undefined
+   */
+  'Payment-Receipt'?: string;
+  /**
+   * @description Always `private`, so no shared cache stores the receipt.
+   * @type string | undefined
+   */
+  'Cache-Control'?: string;
+};
+
+export type CreateBudgetTopupStatus402Headers = {
+  /**
+   * @description The `Payment` challenge: `id`, `realm`, `method`, `intent`,
+   * `header`, `expires`, `description` and `opaque` auth-params plus
+   * the base64url `request`.
+   *
+   * @type string | undefined
+   */
+  'WWW-Authenticate'?: string;
+  /**
+   * @description Always `no-store`, so no cache reuses a challenge.
+   * @type string | undefined
+   */
+  'Cache-Control'?: string;
+};
+
+export type CreateBudgetTopupStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
+export type CreateBudgetTopupStatus503Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 5
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description How much query budget to buy for the agent credential the request is
  * authenticated as.
@@ -107,7 +154,7 @@ export type CreateBudgetTopupStatus503 = Error;
 export type CreateBudgetTopupBody = BudgetTopupInput | undefined;
 
 export type CreateBudgetTopupOptions = {
-  body: CreateBudgetTopupBody;
+  body?: CreateBudgetTopupBody;
   path?: never;
   query?: never;
   headers?: CreateBudgetTopupHeaders;

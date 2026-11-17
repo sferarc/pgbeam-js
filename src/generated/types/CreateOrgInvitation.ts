@@ -76,6 +76,15 @@ export type CreateOrgInvitationStatus409 = Error;
  */
 export type CreateOrgInvitationStatus429 = Error;
 
+export type CreateOrgInvitationStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Invites someone to join the organization. Omitting `role` invites them as a `member`.
  * @type object

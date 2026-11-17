@@ -58,6 +58,15 @@ export type DeleteReplicaStatus429 = Error;
  */
 export type DeleteReplicaStatus500 = Error;
 
+export type DeleteReplicaStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type DeleteReplicaOptions = {
   body?: never;
   path: DeleteReplicaPath;

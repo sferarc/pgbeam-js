@@ -89,6 +89,15 @@ export type CreateSelfHostEnrollmentStatus429 = Error;
  */
 export type CreateSelfHostEnrollmentStatus500 = Error;
 
+export type CreateSelfHostEnrollmentStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for issuing a self-host enrollment token.
  * @type object | undefined
@@ -96,7 +105,7 @@ export type CreateSelfHostEnrollmentStatus500 = Error;
 export type CreateSelfHostEnrollmentBody = CreateSelfHostEnrollmentRequest | undefined;
 
 export type CreateSelfHostEnrollmentOptions = {
-  body: CreateSelfHostEnrollmentBody;
+  body?: CreateSelfHostEnrollmentBody;
   path: CreateSelfHostEnrollmentPath;
   query?: never;
   headers?: CreateSelfHostEnrollmentHeaders;

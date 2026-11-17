@@ -98,6 +98,14 @@ export type UpdateHoneytokenStatus415 = Error;
  */
 export type UpdateHoneytokenStatus500 = Error;
 
+export type UpdateHoneytokenStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 /**
  * @description Request body for creating or updating a honeytoken.
  * @type object

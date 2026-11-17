@@ -54,6 +54,15 @@ export type RevokeOrgInvitationStatus404 = Error;
  */
 export type RevokeOrgInvitationStatus429 = Error;
 
+export type RevokeOrgInvitationStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type RevokeOrgInvitationOptions = {
   body?: never;
   path: RevokeOrgInvitationPath;

@@ -103,6 +103,23 @@ export type UpdatePolicyProfileStatus429 = Error;
  */
 export type UpdatePolicyProfileStatus500 = Error;
 
+export type UpdatePolicyProfileStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
+export type UpdatePolicyProfileStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Mutable fields of a policy profile (used for create and update).
  * @type object

@@ -52,6 +52,15 @@ export type DeleteProjectStatus429 = Error;
  */
 export type DeleteProjectStatus500 = Error;
 
+export type DeleteProjectStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type DeleteProjectOptions = {
   body?: never;
   path: DeleteProjectPath;

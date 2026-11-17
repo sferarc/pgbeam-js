@@ -51,6 +51,24 @@ export type ReleaseDemoCredentialStatus429 = Error;
  */
 export type ReleaseDemoCredentialStatus503 = Error;
 
+export type ReleaseDemoCredentialStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
+export type ReleaseDemoCredentialStatus503Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 5
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Release of a demo credential by its holder. The MCP token proves the caller is the one that was issued the session.
  * @type object

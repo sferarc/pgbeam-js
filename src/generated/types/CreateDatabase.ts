@@ -93,6 +93,15 @@ export type CreateDatabaseStatus429 = Error;
  */
 export type CreateDatabaseStatus500 = Error;
 
+export type CreateDatabaseStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for registering an upstream database.
  * @type object

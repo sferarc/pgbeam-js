@@ -91,6 +91,14 @@ export type UpdateWebhookEndpointStatus415 = Error;
  */
 export type UpdateWebhookEndpointStatus500 = Error;
 
+export type UpdateWebhookEndpointStatus412Headers = {
+  /**
+   * @description Entity tag of the current representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 /**
  * @description Mutable fields of a webhook endpoint (used for create and update).
  * @type object

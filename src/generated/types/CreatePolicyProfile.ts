@@ -93,6 +93,15 @@ export type CreatePolicyProfileStatus429 = Error;
  */
 export type CreatePolicyProfileStatus500 = Error;
 
+export type CreatePolicyProfileStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Mutable fields of a policy profile (used for create and update).
  * @type object

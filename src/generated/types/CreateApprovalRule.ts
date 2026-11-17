@@ -94,6 +94,15 @@ export type CreateApprovalRuleStatus429 = Error;
  */
 export type CreateApprovalRuleStatus500 = Error;
 
+export type CreateApprovalRuleStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for creating or updating an approval rule.
  * @type object

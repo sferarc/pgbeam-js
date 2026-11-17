@@ -58,6 +58,15 @@ export type DeleteCustomDomainStatus429 = Error;
  */
 export type DeleteCustomDomainStatus500 = Error;
 
+export type DeleteCustomDomainStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type DeleteCustomDomainOptions = {
   body?: never;
   path: DeleteCustomDomainPath;

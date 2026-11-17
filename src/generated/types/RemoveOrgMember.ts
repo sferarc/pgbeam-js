@@ -59,6 +59,15 @@ export type RemoveOrgMemberStatus409 = Error;
  */
 export type RemoveOrgMemberStatus429 = Error;
 
+export type RemoveOrgMemberStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type RemoveOrgMemberOptions = {
   body?: never;
   path: RemoveOrgMemberPath;

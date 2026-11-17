@@ -63,6 +63,15 @@ export type GetPolicyStatementKindsStatus429 = Error;
  */
 export type GetPolicyStatementKindsStatus500 = Error;
 
+export type GetPolicyStatementKindsStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type GetPolicyStatementKindsOptions = {
   body?: never;
   path: GetPolicyStatementKindsPath;

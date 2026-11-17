@@ -73,6 +73,23 @@ export type GetSupportCaseStatus404 = Error;
  */
 export type GetSupportCaseStatus500 = Error;
 
+export type GetSupportCaseStatus200Headers = {
+  /**
+   * @description Entity tag for the representation in this response. Send it back in `If-None-Match` on a later read to be told `304 Not Modified` when nothing has changed, or in `If-Match` on a write to have that write refused if the resource changed in the meantime.
+   * @example "9f8a1c2b3d4e5f60a1b2c3d4e5f60718"
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
+export type GetSupportCaseStatus304Headers = {
+  /**
+   * @description Entity tag of the unchanged representation.
+   * @type string | undefined
+   */
+  ETag?: string;
+};
+
 export type GetSupportCaseOptions = {
   body?: never;
   path: GetSupportCasePath;

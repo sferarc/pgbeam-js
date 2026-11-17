@@ -71,6 +71,15 @@ export type PutSchemaAnnotationStatus429 = Error;
  */
 export type PutSchemaAnnotationStatus500 = Error;
 
+export type PutSchemaAnnotationStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for creating or replacing a schema annotation. Keyed by (schema_name, table_name, column_name); an existing annotation with the same key is replaced.
  *

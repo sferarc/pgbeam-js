@@ -93,6 +93,15 @@ export type CreateWebhookEndpointStatus429 = Error;
  */
 export type CreateWebhookEndpointStatus500 = Error;
 
+export type CreateWebhookEndpointStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Mutable fields of a webhook endpoint (used for create and update).
  * @type object

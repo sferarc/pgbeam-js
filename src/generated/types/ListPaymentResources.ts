@@ -24,6 +24,24 @@ export type ListPaymentResourcesStatus429 = Error;
  */
 export type ListPaymentResourcesStatus503 = Error;
 
+export type ListPaymentResourcesStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
+export type ListPaymentResourcesStatus503Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 5
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 export type ListPaymentResourcesOptions = {
   body?: never;
   path?: never;

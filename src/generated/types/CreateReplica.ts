@@ -93,6 +93,15 @@ export type CreateReplicaStatus429 = Error;
  */
 export type CreateReplicaStatus500 = Error;
 
+export type CreateReplicaStatus429Headers = {
+  /**
+   * @description Seconds to wait before retrying.
+   * @example 60
+   * @type integer | undefined
+   */
+  'Retry-After'?: number;
+};
+
 /**
  * @description Request body for adding a read replica to a database.
  * @type object
