@@ -1,5 +1,5 @@
 import { adapterOas } from "@kubb/adapter-oas";
-import { middlewareBarrel } from "@kubb/middleware-barrel";
+import { pluginBarrel } from "@kubb/plugin-barrel";
 import { pluginTs } from "@kubb/plugin-ts";
 import { defineConfig } from "kubb";
 
@@ -20,8 +20,8 @@ export default defineConfig({
   // integerType: "number" preserves v4 behavior; v5 defaults int64 to bigint
   // which would require arithmetic-site changes across dashboard/CLI.
   adapter: adapterOas({ validate: false, integerType: "number" }),
-  middleware: [middlewareBarrel()],
   plugins: [
+    pluginBarrel(),
     pluginTs({
       output: { path: "./types", barrel: { type: "named" } },
       enumType: "asConst",
